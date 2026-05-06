@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bebbond — Sove voor de buurman</title>
+  <meta name="description" content="Sove maakt de buurtvereniging makkelijker, vriendelijker en altijd jouw eigen. Privacy-first, coöperatief, van en voor de buurt.">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <a href="/" class="header-brand">
+        <img src="logo.png" alt="Bebbond" class="header-logo" width="32" height="34">
+        <span class="header-name">Bebond</span>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1 class="hero-title">Sove voor de buurman</h1>
+      <p class="hero-subtitle">Buurtvereniging makkelijker, vriendelijker,<br>en altijd jouw eigen.</p>
+      <div class="hero-cta">
+        <a href="https://sove.bebond.net" class="btn btn-primary">Sove proberen&nbsp;→</a>
+        <a href="#wat-doet-sove" class="btn btn-secondary">Lees meer&nbsp;↓</a>
+      </div>
+    </section>
+
+    <section id="wat-doet-sove" class="section">
+      <h2 class="section-title">Wat doet Sove?</h2>
+      <div class="cards">
+        <div class="card">
+          <div class="card-icon">🤝</div>
+          <h3 class="card-title">Kennismaking met de buurt</h3>
+          <p class="card-text">Sove stelt je voor aan je buren. Wie woont er om de hoek? Wie heeft dezelfde hobby? Je buurt voelt snel vertrouwder.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">📋</div>
+          <h3 class="card-title">Stemmen, agenda, mededelingen</h3>
+          <p class="card-text">Verenigingszaken zonder papierberg. Stemmen over voorstellen, de agenda bijhouden, mededelingen delen — alles in één overzicht.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">🛟</div>
+          <h3 class="card-title">Hulp en ontmoeting in jouw straat</h3>
+          <p class="card-text">Iets nodig? Even hulp bij de taal, een klus, of gewoon een praatje? Sove verbindt je met iemand uit de buurt die helpt.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="privacy" class="section section-alt">
+      <h2 class="section-title">Privacy first</h2>
+      <div class="prose">
+        <p>Jouw berichten blijven in Europa. Geen reclametracking, geen profielen die meereizen over het web. Jij kiest wat Sove onthoudt — en je kunt altijd alles ophalen of wissen. Als Sove een antwoord voor je schrijft, zie je dat direct: elke AI-tekst is gemarkeerd. Jij behoudt de regie.</p>
+      </div>
+    </section>
+
+    <section id="cooperatief" class="section">
+      <h2 class="section-title">Coöperatief, commons</h2>
+      <div class="prose">
+        <p>Bebond is een coöperatie. Dat betekent: één lid, één stem. Wat de buurt opbrengt, gaat terug naar de buurt. Lokale bedrijven betalen om zichtbaar te zijn voor hun eigen buren; een deel van die opbrengst vloeit terug naar de buurtvereniging. De vereniging bepaalt zelf wat ermee gebeurt. Dat is de loop: wat je samen opbouwt, blijft van jou samen.</p>
+      </div>
+    </section>
+
+    <section id="besturen" class="section section-alt">
+      <h2 class="section-title">Voor besturen van buurtverenigingen</h2>
+      <div class="prose">
+        <p>Minder administratie, meer verbinding. Sove neemt de repetitieve werk uit handen — mededelingen, agenda&apos;s, ledenbeheer — zodat het bestuur zich richt op wat telt: de buurt bij elkaar houden.</p>
+        <a href="mailto:hallo@bebond.net?subject=Plan%20een%20gesprek%20—%20Sove%20voor%20onze%20buurtvereniging" class="btn btn-primary">Plan een gesprek&nbsp;→</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <p class="footer-note">Onze vorige site: <a href="https://bebond.nl">bebond.nl</a></p>
+      <p class="footer-contact">Contact: <a href="mailto:hallo@bebond.net">hallo@bebond.net</a></p>
+      <div class="footer-legal">
+        <a href="/privacy">Privacy</a>
+        <a href="/voorwaarden">Voorwaarden</a>
+      </div>
+      <p class="footer-copy">&copy; 2026 Bebond coöperatie</p>
+    </div>
+  </footer>
+
+  <script>
+    document.querySelector('.btn-secondary').addEventListener('click', function(e) {
+      var target = document.querySelector(this.getAttribute('href'));
+      if (target) {
+        e.preventDefault();
+        target.scrollIntoView({ behavior: 'smooth' });
+      }
+    });
+  </script>
+</body>
+</html>
